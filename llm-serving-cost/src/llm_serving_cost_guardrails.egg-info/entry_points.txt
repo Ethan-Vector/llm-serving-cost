@@ -1,0 +1,2 @@
+[console_scripts]
+llm-cost = llm_cost_guardrails.cli:main

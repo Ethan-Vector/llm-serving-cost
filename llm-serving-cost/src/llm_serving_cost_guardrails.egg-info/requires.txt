@@ -1,0 +1,8 @@
+fastapi<1,>=0.115
+uvicorn<1,>=0.30
+
+[dev]
+pytest<9,>=8.2
+ruff<1,>=0.5
+black<25,>=24.4
+pre-commit<4,>=3.7

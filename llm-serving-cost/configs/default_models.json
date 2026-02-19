@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "name": "monthly-pro",
+      "input_price": 0.0000006,
+      "output_price": 0.0000018,
+      "quality": 0.92
+    },
+    {
+      "name": "monthly-lite",
+      "input_price": 0.0000002,
+      "output_price": 0.0000009,
+      "quality": 0.82
+    }
+  ]
+}

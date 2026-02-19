@@ -1,0 +1,16 @@
+[
+  {
+    "name": "customer-support",
+    "model": "monthly-pro",
+    "input_tokens": 1500000,
+    "output_tokens": 500000,
+    "budget": 700
+  },
+  {
+    "name": "batch-analysis",
+    "model": "monthly-lite",
+    "input_tokens": 2000000,
+    "output_tokens": 300000,
+    "budget": 400
+  }
+]
